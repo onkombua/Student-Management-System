@@ -1,2 +1,6 @@
-# Student-Management-System
-A SQL-based system to manage students, courses and enrollments
+student-management-system/
+
+schema.sql
+data.sql
+queries.sql
+READ.md
